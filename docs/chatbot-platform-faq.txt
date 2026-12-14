@@ -1,0 +1,58 @@
+# Verified Notun Alo platform FAQ
+# Keep these answers aligned with the live application. English and Bangla answers
+# are intentionally short so the chat assistant can retrieve the relevant entry.
+
+Q: What is Notun Alo? / নতুন আলো কী?
+Answer:
+(English): Notun Alo is a recycling and collection platform. Users can request recyclable-material pickups, follow their pickup activity, earn reward points, explore eco-friendly shop products, and view environmental impact information.
+(Bangla): নতুন আলো একটি রিসাইক্লিং ও সংগ্রহ প্ল্যাটফর্ম। ব্যবহারকারীরা পুনর্ব্যবহারযোগ্য জিনিস সংগ্রহের অনুরোধ করতে, পিকআপের অবস্থা দেখতে, রিওয়ার্ড পয়েন্ট পেতে, পরিবেশবান্ধব পণ্য দেখতে এবং পরিবেশগত প্রভাব জানতে পারেন।
+
+Q: How do I schedule a pickup in the chatbot? / চ্যাটবট দিয়ে কীভাবে পিকআপ শিডিউল করব?
+Answer:
+(English): Sign in and ask to schedule a pickup. The chat flow asks for the category, estimated weight, and a future date. Review the summary and reply “yes” to save the request; reply “no” to cancel. After saving, the app tries to assign a collection agency. If no agency is available, the saved request remains pending. The request is not created before confirmation.
+(Bangla): লগইন করে পিকআপ শিডিউল করতে বলুন। চ্যাটে ক্যাটাগরি, আনুমানিক ওজন এবং ভবিষ্যতের একটি তারিখ চাওয়া হবে। সারাংশ দেখে “হ্যাঁ” বললে অনুরোধ সংরক্ষণ হবে; “না” বললে বাতিল হবে। সংরক্ষণের পর অ্যাপ একটি এজেন্সি বরাদ্দের চেষ্টা করে। এজেন্সি না থাকলে অনুরোধটি অপেক্ষমাণ থাকবে। নিশ্চিত করার আগে অনুরোধ তৈরি হয় না।
+
+Q: Which categories can I schedule through the chatbot? / চ্যাটবটে কোন ক্যাটাগরির পিকআপ শিডিউল করা যায়?
+Answer:
+(English): The chatbot pickup flow supports Paper, Plastic, and Metal. For a category or item not listed in the flow, check the pickup form or contact the platform team; the chatbot should not promise collection for unsupported items.
+(Bangla): চ্যাটবটের পিকআপ ফ্লোতে কাগজ, প্লাস্টিক এবং ধাতু আছে। তালিকায় নেই এমন জিনিসের জন্য পিকআপ ফর্ম দেখুন বা প্ল্যাটফর্ম টিমের সঙ্গে যোগাযোগ করুন; চ্যাটবটের অনুরোধে নেই এমন জিনিস সংগ্রহের নিশ্চয়তা দেওয়া উচিত নয়।
+
+Q: How are recycling points calculated? / রিসাইক্লিং পয়েন্ট কীভাবে হিসাব হয়?
+Answer:
+(English): Paper earns 15 points per kilogram and Metal earns 30 points per kilogram. Plastic bottle rewards are counted per bottle after an agent reviews the collection photo: 5 points for each transparent bottle and 3 for each colored bottle. For example, 2 kg Paper is about 30 points; 1.5 kg Metal is 45 points; 3 transparent plus 2 colored bottles are 21 points. Add categories for a mixed estimate. Weight-based estimates are rounded to the nearest whole point. Do not calculate plastic bottle rewards by weight.
+(Bangla): কাগজে প্রতি কেজিতে ১৫ পয়েন্ট এবং ধাতুতে প্রতি কেজিতে ৩০ পয়েন্ট পাওয়া যায়। প্লাস্টিকের বোতলের পয়েন্ট এজেন্ট সংগ্রহের ছবি পর্যালোচনা করার পরে প্রতি বোতল হিসেবে গণনা হয়: প্রতিটি স্বচ্ছ বোতলে ৫ এবং প্রতিটি রঙিন বোতলে ৩ পয়েন্ট। যেমন, ২ kg কাগজে আনুমানিক ৩০ পয়েন্ট; ১.৫ kg ধাতুতে ৪৫ পয়েন্ট; ৩টি স্বচ্ছ ও ২টি রঙিন বোতলে ২১ পয়েন্ট। মিশ্র ক্যাটাগরির আনুমানিক হিসাব যোগ করে বলুন। ওজনভিত্তিক হিসাব নিকটতম পূর্ণ পয়েন্টে রাউন্ড হয়। প্লাস্টিকের বোতলের পয়েন্ট ওজন দিয়ে হিসাব করবেন না।
+
+Q: How does plastic bottle photo review work? / প্লাস্টিক বোতলের ছবির পর্যালোচনা কীভাবে হয়?
+Answer:
+(English): An agent uploads one or more pickup photos. The bottle detector suggests transparent and colored bottle boxes and counts. The agent reviews the photos and can correct the counts before confirming. Points are credited only after confirmation; the detector result alone does not award points.
+(Bangla): এজেন্ট পিকআপের এক বা একাধিক ছবি আপলোড করেন। বোতল শনাক্তকারী স্বচ্ছ ও রঙিন বোতলের বক্স এবং সংখ্যা প্রস্তাব করে। নিশ্চিত করার আগে এজেন্ট ছবি দেখে সংখ্যা সংশোধন করতে পারেন। নিশ্চিত করার পরই পয়েন্ট যোগ হয়; শুধু মডেলের ফলাফলে পয়েন্ট দেওয়া হয় না।
+
+Q: Where can I check my points and pickup history? / পয়েন্ট ও পিকআপের ইতিহাস কোথায় দেখব?
+Answer:
+(English): Sign in and open your Dashboard. It shows your account’s reward points and recent pickup activity. The chatbot can also check your points, recent pickup records, and environmental-impact summary using your signed-in account data.
+(Bangla): লগইন করে ড্যাশবোর্ড খুলুন। সেখানে আপনার রিওয়ার্ড পয়েন্ট এবং সাম্প্রতিক পিকআপের তথ্য দেখা যায়। লগইন করা অ্যাকাউন্টের তথ্য ব্যবহার করে চ্যাটবটও পয়েন্ট, সাম্প্রতিক পিকআপ এবং পরিবেশগত প্রভাবের সারাংশ জানাতে পারে।
+
+Q: How do I use the Notun Alo shop? / নতুন আলো শপ কীভাবে ব্যবহার করব?
+Answer:
+(English): Open Shop from the platform to browse available products. Each product card shows its current price and availability. The assistant should not promise that a product is in stock or quote a price unless the live shop data is available.
+(Bangla): প্ল্যাটফর্মের Shop খুলে উপলভ্য পণ্য দেখুন। প্রতিটি পণ্যের কার্ডে বর্তমান মূল্য ও স্টকের তথ্য থাকে। লাইভ শপের তথ্য না থাকলে চ্যাটবট কোনো পণ্যের স্টক বা দাম নিশ্চিত করে বলবে না।
+
+Q: How do I understand my environmental impact? / আমার পরিবেশগত প্রভাব কীভাবে দেখব?
+Answer:
+(English): Open the Impact section from your account or Dashboard to view impact figures calculated from recorded recycling activity and the platform’s material factors. Treat these as estimates based on the recorded data, not direct measurements of your personal emissions.
+(Bangla): আপনার অ্যাকাউন্ট বা ড্যাশবোর্ড থেকে Impact অংশ খুলে নথিভুক্ত রিসাইক্লিং কার্যক্রম এবং প্ল্যাটফর্মের উপকরণভিত্তিক মান দিয়ে হিসাব করা প্রভাবের পরিসংখ্যান দেখুন। এগুলো নথিভুক্ত তথ্যের ভিত্তিতে অনুমান, আপনার ব্যক্তিগত নির্গমনের সরাসরি পরিমাপ নয়।
+
+Q: Does the chatbot know my private account information? / চ্যাটবট কি আমার ব্যক্তিগত অ্যাকাউন্টের তথ্য জানে?
+Answer:
+(English): Private points, impact, and pickup lookups are handled by the application for the signed-in user. General Gemini questions are sent to Google when a Gemini API key is configured, but the application does not add your account balance, contact details, or pickup records to that general-model request. Do not send passwords, one-time codes, NID numbers, or payment details in chat.
+(Bangla): ব্যক্তিগত পয়েন্ট, প্রভাব এবং পিকআপের তথ্য অ্যাপটি লগইন করা ব্যবহারকারীর জন্য নিজে থেকে দেখে। Gemini API key যুক্ত থাকলে সাধারণ AI প্রশ্নের উত্তর Google-এ পাঠানো হয়, তবে সাধারণ মডেল অনুরোধে অ্যাপ আপনার ব্যালেন্স, যোগাযোগের তথ্য বা পিকআপ রেকর্ড যোগ করে না। চ্যাটে পাসওয়ার্ড, OTP, NID নম্বর বা পেমেন্টের তথ্য দেবেন না।
+
+Q: Can the chatbot answer in Bangla or Banglish? / চ্যাটবট কি বাংলা বা বাংলিশে উত্তর দিতে পারে?
+Answer:
+(English): Yes. Write in English for English replies, or in Bangla or Banglish for Bangla replies. The assistant is designed to match the language of your message.
+(Bangla): পারে। ইংরেজিতে লিখলে ইংরেজিতে এবং বাংলা বা বাংলিশে লিখলে বাংলায় উত্তর দেওয়ার জন্য চ্যাটবট তৈরি করা হয়েছে।
+
+
+Q: What is the minimum pickup weight? Can I request a pickup below 6 kg?
+(English): The minimum estimated weight for each pickup request is 6 kg. Requests below 6 kg are not accepted through either the pickup form or chatbot. Exactly 6 kg is accepted.
+(Bangla): প্রতিটি পিকআপ অনুরোধের আনুমানিক ওজন কমপক্ষে ৬ কেজি হতে হবে। ফর্ম বা চ্যাটবট দিয়ে ৬ কেজির কম ওজনের অনুরোধ গ্রহণ করা হয় না। ঠিক ৬ কেজি গ্রহণযোগ্য।

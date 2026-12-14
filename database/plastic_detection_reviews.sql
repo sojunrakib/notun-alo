@@ -1,0 +1,21 @@
+CREATE TABLE IF NOT EXISTS `plastic_detection_reviews` (
+  `id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  `pickup_id` INT(11) NOT NULL,
+  `user_id` INT(11) NOT NULL,
+  `agency_id` INT(11) NOT NULL,
+  `photo_path` VARCHAR(500) NOT NULL,
+  `preview_path` VARCHAR(500) NOT NULL,
+  `detections_json` LONGTEXT NOT NULL,
+  `transparent_count` SMALLINT UNSIGNED NOT NULL DEFAULT 0,
+  `colored_count` SMALLINT UNSIGNED NOT NULL DEFAULT 0,
+  `points_awarded` INT UNSIGNED NOT NULL DEFAULT 0,
+  `status` ENUM('pending','confirmed','retake_required','superseded') NOT NULL DEFAULT 'pending',
+  `created_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  `confirmed_at` TIMESTAMP NULL DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  KEY `idx_plastic_reviews_pickup_status` (`pickup_id`,`status`,`id`),
+  KEY `idx_plastic_reviews_user` (`user_id`,`created_at`),
+  CONSTRAINT `fk_plastic_reviews_pickup` FOREIGN KEY (`pickup_id`) REFERENCES `pickups` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `fk_plastic_reviews_user` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE,
+  CONSTRAINT `fk_plastic_reviews_agency` FOREIGN KEY (`agency_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

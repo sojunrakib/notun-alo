@@ -1,0 +1,60 @@
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyc.*
+*.pyo
+*.pyd
+.venv/
+.plastic-detector-venv/
+env/
+venv/
+ENV/
+.env
+.DS_Store
+.sessions/
+.matplotlib/
+scratch/
+logs/
+*.log
+*.rag_backup
+*.chat_history_backup
+chroma_db/*.sqlite3
+chroma_db/*/
+!chroma_db/.gitkeep
+uploads/*
+!uploads/.gitkeep
+!uploads/plastic_reviews/
+uploads/plastic_reviews/*
+!uploads/plastic_reviews/.htaccess
+ai-service/logs/
+ai-service/models/*.pkl
+*.pkl
+*.png
+!churn_correlation_heatmap.png
+!feature_importance_top10.png
+config/
+!config/.gitkeep
+services/
+!services/.gitkeep
+utils/
+!utils/.gitkeep
+
+# ── Public repository: never publish these ──
+# Site logo and product images are part of the app
+!assets/**/*.png
+# Database dumps with real user emails and password hashes
+notun_alo.sql
+notun_alo_export.sql
+clean_merged_notun_alo.sql
+seed_active_platform.sql
+database/notun_alo.sql
+database/notun_alo_export.sql
+database/clean_merged_notun_alo.sql
+database/seed_active_platform.sql
+# Server operations: paths, services, deployment reports
+deployment-ops/
+# One-time import script with a hard-coded token
+seed_db.php
+# Local-only files
+test_output.html
+.claude/

@@ -1,0 +1,75 @@
+version: '3.8'
+
+services:
+  # ── PHP / Apache App ─────────────────────────────────────
+  php-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      - DB_HOST=db
+      - DB_PORT=3306
+      - DB_USER=${DB_USER}
+      - DB_PASS=${DB_PASS}
+      - DB_NAME=${DB_NAME}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-2.5-flash-lite}
+      - RAG_API_URL=http://flask-app:5000
+      - RAG_ENABLED=${RAG_ENABLED:-false}
+      - BASE_URL=http://localhost:8080/
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # ── Flask RAG / AI Service ────────────────────────────────
+  flask-app:
+    build:
+      context: .
+      dockerfile: Dockerfile.flask
+    ports:
+      - "5000:5000"
+    environment:
+      - DB_HOST=db
+      - DB_PORT=3306
+      - DB_USER=${DB_USER}
+      - DB_PASS=${DB_PASS}
+      - DB_NAME=${DB_NAME}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # ── MySQL 8.0 Database ────────────────────────────────────
+  db:
+    image: mysql:8.0
+    command: >
+      --default-authentication-plugin=mysql_native_password
+      --character-set-server=utf8mb4
+      --collation-server=utf8mb4_unicode_ci
+    environment:
+      - MYSQL_DATABASE=${DB_NAME}
+      - MYSQL_USER=${DB_USER}
+      - MYSQL_PASSWORD=${DB_PASS}
+      - MYSQL_ROOT_PASSWORD=${DB_ROOT_PASS}
+    volumes:
+      - db_data:/var/lib/mysql
+      # Auto-import SQL on first run (alphabetical order)
+      - ./clean_merged_notun_alo.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./migrations_ai.sql:/docker-entrypoint-initdb.d/02_migrations_ai.sql:ro
+      - ./add_category.sql:/docker-entrypoint-initdb.d/03_add_category.sql:ro
+      - ./database/alter_pickups_category_to_varchar.sql:/docker-entrypoint-initdb.d/04_alter_pickups.sql:ro
+    ports:
+      - "3306:3306"
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p${DB_ROOT_PASS}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  db_data:
