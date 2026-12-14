@@ -148,7 +148,7 @@ docker compose up -d
 
 ## 👥 Team
 
-Built by **GhostRiders** for the **ULAB** hackathon.
+Built by **Notun-Alo** Team
 
 ## 📄 License
 
